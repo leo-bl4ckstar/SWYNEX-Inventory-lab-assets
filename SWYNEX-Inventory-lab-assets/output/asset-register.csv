@@ -1,0 +1,4 @@
+asset_id,services_observed,total_events,high_severity_events,review_pending_events,assigned_owner,status,notes
+LAB-01,"Consultation, Installation",8,3,5,Lab Operations Team A (Fictional),Active,Supplied fictional asset mapped from practice-data.csv
+LAB-02,"Installation, Consultation, Repair",10,4,4,Lab Operations Team B (Fictional),Active,Supplied fictional asset mapped from practice-data.csv
+LAB-03,"Repair, Installation",6,3,3,Lab Operations Team C (Fictional),Active,Supplied fictional asset mapped from practice-data.csv
